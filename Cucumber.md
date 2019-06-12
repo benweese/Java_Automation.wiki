@@ -52,15 +52,15 @@ Feature: Highlander
 - **Scenario:** is what is used to define a test that is then broken out into the steps
 - **Scenario Outline:** is used when you want to tie a Scenario to a datatable. This is great for something like login where you want to pass in a table of usernames and passwords.
 ```
-Scenario Outline: eating
-  Given there are <start> cucumbers
-  When I eat <eat> cucumbers
-  Then I should have <left> cucumbers
+Scenario Outline: Login
+  Given I am at a login screen
+  When I enter in <Username> and <password>
+  Then I should have be able to login
 
   Examples:
-    | start | eat | left |
-    |    12 |   5 |    7 |
-    |    20 |   5 |   15 |
+    | Username | password |
+    | benweese | password123 |
+    | johndoe |  123password | 
 ```
 
 ## Step Definition
