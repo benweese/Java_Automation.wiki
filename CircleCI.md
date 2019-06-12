@@ -1,4 +1,3 @@
-# My Experience
 I started out with Gitlab as my job was using it at the time. I didn't know much about the world of docker and configured it to run on a local machine. When I started this project I thought I could use it as it is free but the integration with Gitlab and Github is not the same as other CIs.
 
 ## Gitlab CI
