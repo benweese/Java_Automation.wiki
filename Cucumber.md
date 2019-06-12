@@ -58,9 +58,9 @@ Scenario Outline: Login
   Then I should have be able to login
 
   Examples:
-    | Username | password |
+    | Username | password    |
     | benweese | password123 |
-    | johndoe |  123password | 
+    | johndoe  | 123password | 
 ```
 
 ## Step Definition
