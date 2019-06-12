@@ -1,3 +1,24 @@
+## JUnit Runner
+We create this runner once and use it to run all our test. There is no need to edit this again and it will just be called via maven or on our own when we want to run it thru our IDE.
+
+```
+package TestRunner;
+
+import org.junit.runner.RunWith;
+import cucumber.api.CucumberOptions;
+import cucumber.api.junit.Cucumber;
+
+//This is the JUnit Runner for our test.
+//We are using Cucumber.
+@RunWith(Cucumber.class)
+//We define where the Cucumber framework is located and where our code is.
+@CucumberOptions(features="src/test/resources/Features",glue={"StepDefinition"})
+
+public class runner {
+
+}
+```
+
 ## `import org.junit.Assert;`
 
 This is pretty much all the JUnit I use. Assert. We need it so our test can fail or pass but in the end we don't need anything more. Recruiters will ask you if you know JUnit when all you use is this. I don't know why they ask but they do and the person who should be unit testing is the developer not the QA.
