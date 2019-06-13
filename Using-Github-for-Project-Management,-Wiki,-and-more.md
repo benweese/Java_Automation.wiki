@@ -1,1 +1,1 @@
-//ToDo
+So Github has built in Kanban boards for projects, a wiki for a repo, issues that can be tied to the projects board. Pull Request that work with it. This is not a perfect solution but for a single person this is pretty great. For a team I like both Gitlab and Jira.
